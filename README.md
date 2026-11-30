@@ -45,9 +45,9 @@ Estudando votação verificável em blockchain.
 ---
 
 <!-- CITACAO:INICIO -->
-> O capital é trabalho morto, que apenas se reanima, à maneira dos vampiros, chupando trabalho vivo, e que vive tanto mais quanto mais trabalho vivo chupa.
+> É apenas uma relação social determinada entre os próprios homens que aqui assume, para eles, a forma fantasmagórica de uma relação entre coisas.
 >
-> <sub>K. Marx, *O capital*, livro I, cap. 8</sub>
+> <sub>K. Marx, *O capital*, livro I, cap. 1, seção 4</sub>
 <!-- CITACAO:FIM -->
 
 <sub>✉ matheuszambonin@gmail.com</sub>
