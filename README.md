@@ -45,9 +45,9 @@ Estudando votação verificável em blockchain.
 ---
 
 <!-- CITACAO:INICIO -->
-> É apenas uma relação social determinada entre os próprios homens que aqui assume, para eles, a forma fantasmagórica de uma relação entre coisas.
+> Tudo o que era sólido e estável se desmancha no ar, tudo o que era sagrado é profanado.
 >
-> <sub>K. Marx, *O capital*, livro I, cap. 1, seção 4</sub>
+> <sub>K. Marx e F. Engels, *Manifesto do Partido Comunista*, cap. I</sub>
 <!-- CITACAO:FIM -->
 
 <sub>✉ matheuszambonin@gmail.com</sub>
