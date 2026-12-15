@@ -45,9 +45,9 @@ Estudando votação verificável em blockchain.
 ---
 
 <!-- CITACAO:INICIO -->
-> Tudo o que era sólido e estável se desmancha no ar, tudo o que era sagrado é profanado.
+> Não nos regozijemos demasiadamente com nossas vitórias sobre a natureza. Para cada uma dessas vitórias, a natureza se vinga de nós.
 >
-> <sub>K. Marx e F. Engels, *Manifesto do Partido Comunista*, cap. I</sub>
+> <sub>F. Engels, *Dialética da natureza*, “O papel do trabalho na transformação do macaco em homem”</sub>
 <!-- CITACAO:FIM -->
 
 <sub>✉ matheuszambonin@gmail.com</sub>
