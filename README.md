@@ -45,9 +45,9 @@ Estudando votação verificável em blockchain.
 ---
 
 <!-- CITACAO:INICIO -->
-> Não nos regozijemos demasiadamente com nossas vitórias sobre a natureza. Para cada uma dessas vitórias, a natureza se vinga de nós.
+> Toda a natureza, das menores partículas aos maiores corpos, do grão de areia ao sol, tem sua existência num eterno nascer e perecer, num fluxo incessante, num movimento e numa mudança sem fim.
 >
-> <sub>F. Engels, *Dialética da natureza*, “O papel do trabalho na transformação do macaco em homem”</sub>
+> <sub>F. Engels, *Dialética da natureza*, introdução</sub>
 <!-- CITACAO:FIM -->
 
 <sub>✉ matheuszambonin@gmail.com</sub>
