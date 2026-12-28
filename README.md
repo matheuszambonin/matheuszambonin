@@ -45,9 +45,9 @@ Estudando votação verificável em blockchain.
 ---
 
 <!-- CITACAO:INICIO -->
-> Toda a natureza, das menores partículas aos maiores corpos, do grão de areia ao sol, tem sua existência num eterno nascer e perecer, num fluxo incessante, num movimento e numa mudança sem fim.
+> Hegel foi o primeiro a expor corretamente a relação entre liberdade e necessidade. Para ele, a liberdade é a compreensão da necessidade.
 >
-> <sub>F. Engels, *Dialética da natureza*, introdução</sub>
+> <sub>F. Engels resumindo Hegel, *Anti-Dühring*, parte I, cap. XI</sub>
 <!-- CITACAO:FIM -->
 
 <sub>✉ matheuszambonin@gmail.com</sub>
